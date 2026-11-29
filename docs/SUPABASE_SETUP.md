@@ -6,6 +6,8 @@ and their data stays in their browser.
 
 ## 1. Create the app's tables (once)
 
+**Status of the connected project (checked 29 Nov 2026):** the six `fc_*` tables already exist with RLS enabled, so for the existing `financial-controller` Supabase project this step is already done. Do not run the migration again. Follow it only for a new Supabase project.
+
 1. In the Supabase dashboard: **Database → Backups**, confirm a recent backup exists (or download one).
 2. Open **SQL Editor → New query**, paste the whole of `supabase/migrations/0001_finance_schema.sql`, and run it.
 3. Expected result: "Success. No rows returned." It creates only `fc_profiles`, `fc_transactions`,
